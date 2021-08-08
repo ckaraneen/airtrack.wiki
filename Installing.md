@@ -1,4 +1,4 @@
-1. Clone repo
+1. Clone this repo
 2. Download and install [Arduino IDE](https://www.arduino.cc/en/software)
 3. Upload [shield.ino](https://github.com/ckarageorgkaneen/airtrack-pybpod/blob/master/airtrack/src/actuator/shield/shield.ino) to Arduino UNO
 4. Download and install [Anaconda](https://www.anaconda.com/download/) or [Miniconda](https://conda.io/miniconda.html)
