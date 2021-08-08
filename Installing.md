@@ -12,7 +12,7 @@
     ```bash
     conda activate airtrack-env
     ```
-7. Install airtrack (may take a few minutes):
+7. Install airtrack (will ask for password, may take a few minutes):
 
    ```bash
    ./scripts/install.sh
