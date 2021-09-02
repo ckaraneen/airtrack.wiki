@@ -1,4 +1,4 @@
-The [state diagram](https://github.com/ckarageorgkaneen/airtrack/blob/master/resources/state_diagram.png):
+The [state diagram](https://github.com/ckarageorgkaneen/airtrack/blob/master/resources/state_diagram.png) that pybpod implements:
 
 [[https://github.com/ckarageorgkaneen/airtrack/blob/master/resources/state_diagram.png]] 
 
