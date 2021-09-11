@@ -1,1 +1,1 @@
-[[https://github.com/ckarageorgkaneen/airtrack/blob/master/resources/schematic.png]]
+[[https://github.com/ckarageorgkaneen/airtrack/blob/master/resources/schematic/schematic.png]]
